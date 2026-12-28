@@ -50,7 +50,7 @@ I'm an Agentic Software Engineer in Seoul. AI agents write the implementation. I
 
 ## Selected work
 
-**Exem**, AI Data Division, since 2025. Before that, **WiseItech**, 2022 to 2025.
+**Exem**, AI Data Division, since 2025. Before that, **WiseItech**, 2022 to 2025. Plus merged open source contributions.
 
 | System | Company | Contribution |
 |:--|:--|:--|
@@ -59,6 +59,7 @@ I'm an Agentic Software Engineer in Seoul. AI agents write the implementation. I
 | Metadata system for finance | WiseItech | ITSM integration API, deployment automation |
 | Education data integration | WiseItech | Metadata APIs across 17 regional education offices |
 | Vocational training LMS | WiseItech | External employment system integration, Quartz batch jobs, SQL tuning |
+| [Atlas](https://github.com/papapitufo/atlas/pull/58) code map plugin | Open source | Swift support: dependency arrows by SwiftPM target and Xcode folder, Swift declarations in `/flow`, checked against `swiftc` on 70k declarations. Shipped in 0.9.0 |
 
 <br/>
 
